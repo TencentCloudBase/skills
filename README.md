@@ -39,7 +39,7 @@ cp -r config/source/skills/auth-tool .cursor/skills/
 
 ## Available Skills
 
-This repository contains 32 skills:
+This repository contains 33 skills:
 
 - **ai-model-nodejs** (ai-model-nodejs)
   "Use this skill for Node.js backend AI via @cloudbase/node-sdk (>=3.16.0) — cloud functions, CloudRun, Express/Koa/NestJS, serverless APIs, scheduled jobs, LLM proxies, agent orchestration. Node image generation uses ai.createImageModel('hunyuan-image') plus a prompt. Browser hy-image-v3.5-preview image generation belongs to ai-model-web (messages input, not this prompt API). Text via ai.createModel with groups cloudbase, the legacy hunyuan-v3 / hunyuan-exp, or custom-*; model ids (e.g. deepseek-v4.1-flash, glm-5.3, kimi-k2.6) go in the `model` field of generateText/streamText. MUST run two-step preflight before code — see body. NOT for browser/Web (use ai-model-web) or Mini Program (use ai-model-wechat)."
@@ -55,6 +55,9 @@ This repository contains 32 skills:
 
 - **auth-tool-cloudbase** (auth-tool-cloudbase)
   CloudBase auth provider configuration and login-readiness guide. This skill should be used when users need to inspect, enable, disable, or configure auth providers, publishable-key prerequisites, login methods, SMS/email sender setup, or other provider-side readiness before implementing a client or backend auth flow.
+
+- **auth-users-cloudbase** (auth-users-cloudbase)
+  CloudBase auth_v4 (next-generation / supabase-auth) user management and email template guide. Use when users need to list, inspect, create, update, ban, unban, or delete CloudBase login users (including soft delete and batch delete), manage user metadata/password, or list/get/reset auth email templates; also route auth_v2/auth_v3 environments to legacy tcb user commands or the console.
 
 - **auth-web-cloudbase** (auth-web-cloudbase)
   CloudBase Web Authentication Quick Guide for frontend integration after auth-tool has already been checked. Provides concise and practical Web authentication solutions with multiple login methods and complete user management.
